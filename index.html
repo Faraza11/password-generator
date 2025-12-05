@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Password Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="generator">
+  <h2>⚡ Random Password Generator</h2>
+
+  <!-- PASSWORD DISPLAY -->
+  <div class="display-box">
+    <span id="password">Click Generate</span>
+    <div class="copy-btn" id="copyBtn">📋</div>
+  </div>
+
+  <!-- STRENGTH METER -->
+  <div class="strength-bars">
+    <div id="bar1"></div>
+    <div id="bar2"></div>
+    <div id="bar3"></div>
+    <div id="bar4"></div>
+  </div>
+
+  <div class="options">
+    <div class="option-row">
+      <label>Password Length: <span id="lenVal">12</span></label>
+    </div>
+    <input type="range" min="4" max="40" value="12" id="length" class="slider">
+
+    <div class="option-row">
+      <label>Include Uppercase</label>
+      <input type="checkbox" id="upper" checked>
+    </div>
+
+    <div class="option-row">
+      <label>Include Lowercase</label>
+      <input type="checkbox" id="lower" checked>
+    </div>
+
+    <div class="option-row">
+      <label>Include Numbers</label>
+      <input type="checkbox" id="number" checked>
+    </div>
+
+    <div class="option-row">
+      <label>Include Symbols</label>
+      <input type="checkbox" id="symbol" checked>
+    </div>
+  </div>
+
+  <button id="generate">GENERATE 🔮</button>
+</div>
+<script src="script.js"></script>
+
+</body>
+</html>
